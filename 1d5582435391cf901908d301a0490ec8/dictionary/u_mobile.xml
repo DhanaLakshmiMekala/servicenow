@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1f274e075391cf901908d301a0490ece" label="mobile" max_length="40" name="u_mobile" type="collection"/>
+</database>
